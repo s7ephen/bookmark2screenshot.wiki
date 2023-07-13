@@ -25,14 +25,14 @@ Eventually it will hopefully be in a standalone docker container.
 
 which can then be used to generate a static HTML gallery (with "lightbox" feature) from the generated screenshots.
 
-Eventually I'd like to put bookmark2screenshot and the companion gallery making tool that is bundled into `sa7ori/bookmark2_screenshot_gallerymaker` into a single docker container that can do both the screenshotting and gallery generation. (But bundling Firefox/x11 headless in docker is non trivial.)
+Eventually I'd like to put bookmark2screenshot and the companion gallery making tool that is bundled into [sa7ori/bookmark2_screenshot_gallerymaker](https://hub.docker.com/r/sa7ori/bookmark2screenshot_gallerymaker) into a single docker container that can do both the screenshotting and gallery generation. (But bundling Firefox/x11 headless in docker is non trivial.)
 
 Nonetheless there is value to having the gallery making tool in a container by itself (because of all the fonts and image manipulation libraries that tend to conflict with other stuff).
 
 ## Using Bookmark2Screenshot
 First we need to export our bookmarks ![7eb3e80b5dcd3a816ee109a8b7294e82.png](./media/884f29d1f88648fbb75c38ba0bc74337.png)
 
-### Extract URLs from Bookmarks
+### 1. Extract URLs from Bookmarks
 Next we generate the URLs file by running `bookmark2screenshot` to see what needs to be done.
 (eventually this step will just be integrated, but I wanted to make it flexible across browser versions for now)
 ![cf0871f4be5e59db63883bf8c3443aa7.png](./media/c22b31812700469c816e74016736f319.png)
@@ -44,7 +44,8 @@ After running the command to generate the URLs we now have a text file with one 
 As an artifact of how the URL extraction is done, there may be some invalid URLS, you can delete those lines by editing the file (they will usually be sorted to the top of the file). Leaving them will just generate screenshots of unresolved URLs.
 ![58a61f1293e9f2e71c15e0c32d48abff.png](./media/76f21a4d75b548928466b992a12c6d36.png)
 
-Now we can comment the screenshot generation using the URLs file we generated. To do this you will need Firefox installed unfortunately. (As mentioned above I'd like to get this into a docker container to it future proof and more portable.)
+### 2. Generate Screenshots
+Now we can commence the screenshot generation using the URLs file we generated. To do this you will need Firefox installed unfortunately. (As mentioned above I'd like to get this into a docker container to it future proof and more portable.)
 ![94e05b29f636f0d4494a895fb8dabb96.png](./media/98ca17dddeeb475db8fdacbe5e55d2b9.png)
 ![d4a342b8084f306aa7cf9d589a9a2f10.png](./media/b8fef2853b104ba6b82c0e092a8926ea.png)
 
@@ -52,7 +53,7 @@ The tool will preview some of the URLs for you, show you the total count, genera
 ![01687fa8258bb3d807151bc2b1091db8.png](./media/d90364a4575b45cf9bfc43f7dab35e4f.png)
 ![09896f6a8a92793cdf8c2194e8882f75.png](./media/d5e29842664b4bc4831a005a62cbc37e.png)
 
-### Generating a Gallery from these screenshots
+### 3. Generating a Gallery from these screenshots
 Now that we have created a directory full of screenshots of our bookmarks, we can also now optionally create a gallery of these. For this we will be using the `bookmark2screenshot_gallerymaker` docker container. 
 Found here: https://hub.docker.com/r/sa7ori/bookmark2screenshot_gallerymaker
 
@@ -64,6 +65,7 @@ You will see in the Usage that it takes two arguments.
 2. The output directory to place the HTML gallery in
 ![c55723c070d815007c5c7ef75fb99768.png](./media/5ca17fdf66d64a6fbae1b2da791f0732.png)
 
+#### Run bookmark2screenshot_gallerymaker.sh 
 So we run `bookmark2screenshot_gallerymaker.sh` and it passes all the necessary arguments and options into the docker container, downloading it first if necessary. (Make sure to pass fully qualified file paths to it, because docker is dumb and complains about relative paths)
 ![2f899c5d69dbe6d5b6cb90c2900a9b4d.png](./media/b03a8631c92d44ef9479ba4a2fd09c91.png)
 
@@ -73,9 +75,11 @@ After a short while it will be done and a new directory containing a web-gallery
 We can then use the HTTP Server built into [Seacrane](https://github.com/s7ephen/seacrane/wiki#share-a-directory-via-http-httpdir) (or any other way to serve that directory to a webbrowser) to see the results.
 ![972e56530b90a22cda4ed603661c1056.png](./media/afbbb9d9b3904452bfd619fd90f773e1.png)
 
+#### It all works!
 Excellent, it seems to be working:
 ![9fa759e3a1f846348790919815b6c845.png](./media/8d419c30c593405aa5459f9ccc29523b.png)
 
+#### Video demo of the results
 Let's try from another computer since [seacrane](https://github.com/s7ephen/seacrane/wiki#share-a-directory-via-http-httpdir) is serving it to the network.
 This is a video demo of the gallery. 
 [bookmark2screenshot_gallery_demo_2x.mp4](./media/590eccbde350496f8e99b6f9e9c9f01c.mp4)
