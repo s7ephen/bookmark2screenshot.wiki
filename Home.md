@@ -67,19 +67,4 @@ Excellent, it seems to be working:
 
 Let's try from another computer since seacrane is serving it to the network.
 
-[bookmark2screenshot_gallery_demo.mp4](./media/e86de8acc87f48de946fb3e6e45e840a.mp4)
-
-
-
 [bookmark2screenshot_gallery_demo_2x.mp4](./media/590eccbde350496f8e99b6f9e9c9f01c.mp4)
-
-
-
-[bookmark2screenshot_gallery_demo_4x.mp4](./media/b037abf3d4f446b19b4c16f50c55f90f.mp4)
-
-
-
-
-
-
-
