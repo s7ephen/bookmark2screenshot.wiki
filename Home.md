@@ -1,4 +1,4 @@
-# README for Bookmark2Screenshot
+# Intro
 This tool will use exported bookmarks from Chrome/Brave and generate screenshots of each URL in the bookmarks file.
 
 A companion docker image called `sa7ori/bookmark2screenshot_gallerymaker` 
