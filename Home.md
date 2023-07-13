@@ -21,7 +21,7 @@ Eventually it will hopefully be in a standalone docker container.
 1. Export your Bookmarks to html from Brave/Chrome/Chromium
 2. Use `bookmark2screenshot` to extract URLs from bookmarks file
 3. Run `bookmark2screenshot` to generate screenshot images from the bookmarks.
-4. Generate a webgallery of the images by using a companion tool called `bookmark2_screenshot_gallerymaker` 
+4. Generate a webgallery of the images by using a companion tool called [bookmark2_screenshot_gallerymaker](https://hub.docker.com/r/sa7ori/bookmark2screenshot_gallerymaker)
 
 which can then be used to generate a static HTML gallery (with "lightbox" feature) from the generated screenshots.
 
