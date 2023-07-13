@@ -9,7 +9,8 @@ This tool is part of a family of tools to help with management, archiving, and a
 |OCRDocker | https://hub.docker.com/r/sa7ori/ocrdocker | Extract text from image files and archive it | 
 | GoALPoST | https://github.com/s7ephen/goalpost | Extract all names, proper nouns from ebooks, pdfs, and text files using Natural Language Processing "Part o    f Speech Tagging" | 
 | Seacrane | https://github.com/s7ephen/seacrane/wiki#finding-duplicate-files-and-making-a-directory-snapshot-filedups | Finding Duplicate Files and directory tree-diffing | 
-
+| ArchiveBox | https://archivebox.io/ | not my tool, but highly recommend. (I have a similar private project, i will release soon). It is like running http://archive.is on your own computers(s). |
+ 
 # Requirements
 - Firefox
 - sed/awk
