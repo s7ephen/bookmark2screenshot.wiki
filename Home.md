@@ -67,4 +67,4 @@ Excellent, it seems to be working:
 
 Let's try from another computer since seacrane is serving it to the network.
 
-![bookmark2screenshot_gallery_demo_2x.mp4](./media/590eccbde350496f8e99b6f9e9c9f01c.mp4)
+[bookmark2screenshot_gallery_demo_2x.mp4](./media/590eccbde350496f8e99b6f9e9c9f01c.mp4)
