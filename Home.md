@@ -66,5 +66,5 @@ Excellent, it seems to be working:
 ![9fa759e3a1f846348790919815b6c845.png](./media/8d419c30c593405aa5459f9ccc29523b.png)
 
 Let's try from another computer since seacrane is serving it to the network.
-
+This is a video demo below (I guess github mp4 embeds are not working ):
 [bookmark2screenshot_gallery_demo_2x.mp4](./media/590eccbde350496f8e99b6f9e9c9f01c.mp4)
