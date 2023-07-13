@@ -79,4 +79,4 @@ Excellent, it seems to be working:
 Let's try from another computer since [seacrane](https://github.com/s7ephen/seacrane/wiki#share-a-directory-via-http-httpdir) is serving it to the network.
 This is a video demo of the gallery. 
 [bookmark2screenshot_gallery_demo_2x.mp4](./media/590eccbde350496f8e99b6f9e9c9f01c.mp4)
-[LargeGifEmbed](./media/bookmark2screenshot_gallery_demo_4x_lowerrez.gif)
+[LargeGifEmbed](./media/bookmark2screenshot_gallery_demo_4x_much_lowerrez.gif)
